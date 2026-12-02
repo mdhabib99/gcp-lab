@@ -1,0 +1,17 @@
+# Learning example from the lab:
+# This resource intentionally omits network_interface.
+# Running terraform validate/plan with this as the active resource
+# will fail because Compute Engine requires at least one network interface.
+#
+# It is stored with the .example suffix so Terraform does not load it.
+
+resource "google_compute_instance" "terraform_without_network" {
+  name         = "terraform"
+  machine_type = "e2-micro"
+
+  boot_disk {
+    initialize_params {
+      image = "debian-cloud/debian-12"
+    }
+  }
+}
