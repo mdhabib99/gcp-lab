@@ -1,4 +1,4 @@
-# Local Infrastructure with Terraform
+## Local Infrastructure with Terraform
 
 ## Project Goal
 Manage local Docker and Kubernetes infrastructure using Terraform.
